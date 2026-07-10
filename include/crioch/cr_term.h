@@ -20,7 +20,5 @@ typedef struct Cr_Term
 extern Cr_Term cr_term;
 
 int8_t cr_term_init(void);
-int8_t cr_term_update(void);
-int8_t cr_term_enable_event_handling(void); // Enables signal handlers
 
 #endif
