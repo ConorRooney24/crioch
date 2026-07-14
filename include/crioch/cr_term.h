@@ -5,6 +5,8 @@
 #define CR_TERM
 
 #include <stdint.h>
+#include <termios.h>
+#include "cr_mode.h"
 
 typedef struct Cr_Term
 {
@@ -14,7 +16,10 @@ typedef struct Cr_Term
     uint16_t height_p;
 
     uint8_t event_handling_enabled; // Is event handling enabled?
-    uint8_t resized; // Resized since last check
+    uint8_t resized; // Resized since last check?
+
+    Cr_Mode mode;
+    struct termios original_state;
 } Cr_Term;
 
 extern Cr_Term cr_term;
