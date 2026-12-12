@@ -60,7 +60,7 @@
 #define CR_ANSI_REVERSE_DISABLE()       printf("\033[27m")
 #define CR_ANSI_HIDDEN()                printf("\033[8m")
 #define CR_ANSI_HIDDEN_DISABLE()        printf("\033[28m")
-#define CR_ANSI_STRIKETHROUGH           printf("\033[9m")
+#define CR_ANSI_STRIKETHROUGH()         printf("\033[9m")
 #define CR_ANSI_STRIKETHROUGH_DISABLE() printf("\033[29m")
 
 // Foreground Colours
